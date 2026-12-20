@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Bài thực hành tin nhóm 1</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #172c50, #55266d);
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 3px solid gold;
+}
+
+header h1 {
+    color: gold;
+    font-size: 40px;
+    margin: 15px;
+}
+
+nav {
+    background: #080e19;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+section {
+    margin: 35px 0;
+}
+
+h2 {
+    color: gold;
+    margin-bottom: 20px;
+    border-left: 5px solid gold;
+    padding-left: 12px;
+}
+
+.intro {
+    background: #1c2940;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.intro p {
+    margin-bottom: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #1c2940;
+}
+
+th, td {
+    border: 1px solid #53627c;
+    padding: 13px;
+    text-align: center;
+}
+
+th {
+    background: #344768;
+    color: gold;
+}
+
+tr:hover {
+    background: #30415d;
+}
+
+.SSS { color: gold; font-weight: bold; }
+.SS { color: #ff795d; font-weight: bold; }
+.S { color: #c69aff; font-weight: bold; }
+.A { color: #55baff; font-weight: bold; }
+.B { color: #5cdb9c; font-weight: bold; }
+
+.fruit-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.fruit {
+    background: #1c2940;
+    border: 1px solid #465775;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.fruit:hover {
+    transform: translateY(-7px);
+    border-color: gold;
+}
+
+.fruit img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.fruit h3 {
+    color: gold;
+    font-size: 23px;
+}
+
+.fruit p {
+    text-align: left;
+    margin: 10px 0;
+    color: #d3dcec;
+}
+
+button {
+    background: #d6a832;
+    color: black;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: gold;
+}
+
+footer {
+    background: #080e19;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    color: #aab8cc;
+}
+
+/* PHẦN COMBO TRÁI ÁC QUỶ */
+.combo-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.combo-fruit {
+    background: #1c2940;
+    border: 1px solid #465775;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.combo-fruit h3 {
+    color: gold;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.combo-item {
+    margin: 15px 0;
+}
+
+.combo-item h4 {
+    color: #d6a832;
+    margin-bottom: 8px;
+}
+
+.video-placeholder {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 15px;
+    background: #080e19;
+    border: 2px dashed #71809a;
+    border-radius: 8px;
+    color: #aab8cc;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Bài thực hành tin nhóm 1</h1>
+    <h2>Xếp hạng trái ác quỷ trong blox fruit</h2>
+
+   
+
+    <br>
+
+    <p> Điệp Gia Huy và Nguyễn Văn Duy</p>
+    <p> Lớp 12A2</p>
+    <p> THPT Bãi Cháy</p>
+</header>
+
+<nav>
+    <a href="#gioithieu">Giới thiệu</a>
+    <a href="#xephang">Xếp hạng</a>
+    <a href="#chitiet">Chi tiết trái ác quỷ</a>
+    <a href="#combo">Một số combo của các trái</a>
+</nav>
+
+<div class="container">
+
+<!-- GIỚI THIỆU -->
+
+<section id="gioithieu">
+
+    <h2>1. Giới thiệu về trái ác quỷ</h2>
+
+    <div class="intro">
+
+        <p>
+        Blox Fruits là một trò chơi nổi tiếng trên nền tảng Roblox,
+        lấy cảm hứng từ thế giới One Piece.
+        </p>
+
+        <p>
+        Trong trò chơi, trái ác quỷ là những vật phẩm đặc biệt
+        giúp người chơi sở hữu các năng lực khác nhau.
+        Mỗi loại trái có những kỹ năng và sức mạnh riêng biệt.
+        </p>
+
+        <p>
+        Có những trái giúp người chơi điều khiển nguyên tố,
+        biến hình thành quái thú hoặc tăng khả năng chiến đấu.
+        </p>
+
+        <p>
+        Trong bài viết này, chúng em sẽ giới thiệu và đánh giá
+        10 trái ác quỷ nổi bật dựa trên sức mạnh và khả năng chiến đấu.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- BẢNG XẾP HẠNG -->
+
+<section id="xephang">
+
+    <h2>2. Bảng xếp hạng sức mạnh</h2>
+
+    <table>
+        <tr>
+            <th>Thứ hạng</th>
+            <th>Tên trái ác quỷ</th>
+            <th>Tier</th>
+            <th>Đánh giá</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Dragon</td>
+            <td class="SSS">SSS</td>
+            <td>Cực kỳ mạnh</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Kitsune</td>
+            <td class="SS">SS</td>
+            <td>Rất mạnh</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Tiger</td>
+            <td class="SS">SS</td>
+            <td>Rất mạnh</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Gas</td>
+            <td class="SS">SS</td>
+            <td>Rất mạnh</td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>Buddha</td>
+            <td class="S">S</td>
+            <td>Mạnh</td>
+        </tr>
+
+        <tr>
+            <td>6</td>
+            <td>Dough</td>
+            <td class="S">S</td>
+            <td>Mạnh</td>
+        </tr>
+
+        <tr>
+            <td>7</td>
+            <td>Control</td>
+            <td class="S">S</td>
+            <td>Mạnh</td>
+        </tr>
+
+        <tr>
+            <td>8</td>
+            <td>Yeti</td>
+            <td class="S">S</td>
+            <td>Mạnh</td>
+        </tr>
+
+        <tr>
+            <td>9</td>
+            <td>Venom</td>
+            <td class="A">A</td>
+            <td>Khá mạnh</td>
+        </tr>
+
+        <tr>
+            <td>10</td>
+            <td>Rocket</td>
+            <td class="B">B</td>
+            <td>Cơ bản</td>
+        </tr>
+    </table>
+
+</section>
+
+
+<!-- CHI TIẾT CÁC TRÁI -->
+
+<section id="chitiet">
+
+<h2>3. Thông tin chi tiết các trái ác quỷ</h2>
+
+<div class="fruit-list">
+
+    <div class="fruit">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLf91liTxgTTw_-sEONZ5dlagSCY15eyb0Z_mI1CWvkw&s "
+     alt="Kitsune">
+        <h3>Kitsune</h3>
+        <p>Kitsune là trái hệ Beast, cho phép người chơi biến thành hồ ly. Trái này nổi bật với tốc độ di chuyển cao, khả năng truy đuổi và sát thương mạnh.</p>
+        <p><b>Tier:</b> <span class="SS">SS</span></p>
+        <audio controls src="https://files.catbox.moe/ipphjz.m4a"></audio>
+    </div>
+
+    <div class="fruit">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO_axf_YUDSk4wZIQ8Q96XCC4464fEfoJpN8sBXENH_g&s=10">
+        <h3>Venom</h3>
+        <p>Venom sở hữu sức mạnh độc tố. Các kỹ năng có thể gây sát thương liên tục và tạo áp lực lớn lên đối thủ trong chiến đấu, nhưng trái đã quá cũ và yếu hầu hết hơn các trái khác.</p>
+        <p><b>Tier:</b> <span class="A">A</span></p>
+        <audio controls src="https://files.catbox.moe/d8m5bv.m4a"></audio>
+    </div>
+
+    <div class="fruit">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSexDYWrwRVx_9gHveihL-e23jqo1m7A34z0RUx5ottuQ&s">
+        <h3>Tiger</h3>
+        <p>Tiger thiên về tốc độ và tấn công. Khả năng biến hình cùng những đòn đánh nhanh khiến nó rất nguy hiểm trong PvP.</p>
+        <p><b>Tier:</b> <span class="SS">SS</span></p>
+        <audio controls src="https://files.catbox.moe/d8m5bv.m4a"></audio>
+    </div>
+
+    <div class="fruit">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDYnB_AsRlaaK9AixCkMFHDH7HzJmoZbwvdCjchE_KrA&s=10">
+        <h3>Buddha</h3>
+        <p>Buddha cho phép người chơi biến thành hình dạng khổng lồ. Trái này có tầm đánh rộng và rất hữu ích trong việc cày level. Dù vậy, điểm yếu là dễ bị người khác tấn công.</p>
+        <p><b>Tier:</b> <span class="S">S</span></p>
+        <button onclick="playSound(550)">Nghe âm thanh</button>
+    </div>
+
+    <div class="fruit">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX4QOWdwrNF0otZ3gn5m165lLwq12YWg7TnAsFSwD97w&s">
+        <h3>Dough</h3>
+        <p>Dough sở hữu các kỹ năng liên quan đến bột. Khi thức tỉnh, trái này có khả năng tạo combo, khống chế và gây sát thương lớn.</p>
+        <p><b>Tier:</b> <span class="S">S</span></p>
+        <button onclick="playSound(600)">Nghe âm thanh</button>
+    </div>
+
+    <div class="fruit">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9JnnU2Y4HaDdow6UfgPpkW_ueEpB_rAGNxvCBmmc1Hg&s">
+        <h3>Gas</h3>
+        <p>Gas có khả năng sử dụng khí độc để tấn công đối thủ. Các kỹ năng có phạm vi rộng và gây sát thương liên tục.</p>
+        <p><b>Tier:</b> <span class="SS">SS</span></p>
+        <button onclick="playSound(650)">Nghe âm thanh</button>
+    </div>
+
+    <div class="fruit">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUi7SYpLc3CK7rWX8UL2VMlSpxOPIjbhtRcjssZmFvZg&s">
+        <h3>Control</h3>
+        <p>Control cho phép người chơi điều khiển không gian trong một khu vực. Đây là trái có lối chơi chiến thuật và nhiều cách kết hợp kỹ năng.</p>
+        <p><b>Tier:</b> <span class="S">S</span></p>
+        <button onclick="playSound(700)">Nghe âm thanh</button>
+    </div>
+
+    <div class="fruit">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1PqfTx5NdSpH2vC7iYtkg5l7prDkxFlwGT4D4K8ywbA&s=10">
+        <h3>Yeti</h3>
+        <p>Yeti là trái Beast mang sức mạnh băng giá. Người chơi có thể biến thành quái thú tuyết, sở hữu khả năng chống chịu và khống chế tốt.</p>
+        <p><b>Tier:</b> <span class="S">S</span></p>
+        <button onclick="playSound(750)">Nghe âm thanh</button>
+    </div>
+
+    <div class="fruit">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXx1QUlF0nbMLwI3sAP8hXlaQnMl9kPz0u7vcOc2k3ww&s">
+        <h3>Dragon</h3>
+        <p>Dragon có khả năng biến hình thành rồng, sở hữu sát thương lớn và phạm vi tấn công rộng. Đây là trái đứng đầu bảng xếp hạng. Trái này có giá trị lớn nhất và hiếm nhất, thường được săn bởi người chơi.</p>
+        <p><b>Tier:</b> <span class="SSS">SSS</span></p>
+        <button onclick="playSound(850)">Nghe âm thanh</button>
+    </div>
+
+    <div class="fruit">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDAiWyoEtF1AniYh3Lcyh58nB8L1585QXHDmBai1rU4Q&s=10">
+        <h3>Rocket</h3>
+        <p>Rocket là trái ác quỷ cơ bản, có những kỹ năng phóng và lao nhanh. Đây là lựa chọn phù hợp cho người mới bắt đầu.</p>
+        <p><b>Tier:</b> <span class="B">B</span></p>
+        <button onclick="playSound(300)">Nghe âm thanh</button>
+    </div>
+
+</div>
+</section>
+
+
+<!-- MỘT SỐ COMBO CỦA CÁC TRÁI -->
+<section id="combo">
+    <h2>4. Một số combo của các trái</h2>
+
+    <div class="combo-list">
+        <div class="combo-fruit">
+            <h3>Trái Kitsune</h3>
+
+            <div class="combo-item">
+                <h4>Combo 1</h4>
+                <div class="video-placeholder">
+                    Chèn video combo Kitsune 1 tại đây
+                </div>
+            </div>
+
+            <div class="combo-item">
+                <h4>Combo 2</h4>
+                <div class="video-placeholder">
+                    Chèn video combo Kitsune 2 tại đây
+                </div>
+            </div>
+
+            <div class="combo-item">
+                <h4>Combo 3</h4>
+                <div class="video-placeholder">
+                    Chèn video combo Kitsune 3 tại đây
+                </div>
+            </div>
+        </div>
+
+        <div class="combo-fruit">
+            <h3>Trái Dough</h3>
+
+            <div class="combo-item">
+                <h4>Combo 1</h4>
+                <div class="video-placeholder">
+                    Chèn video combo Dough 1 tại đây
+                </div>
+            </div>
+
+            <div class="combo-item">
+                <h4>Combo 2</h4>
+                <div class="video-placeholder">
+                    Chèn video combo Dough 2 tại đây
+                </div>
+            </div>
+
+            <div class="combo-item">
+                <h4>Combo 3</h4>
+                <div class="video-placeholder">
+                    Chèn video combo Dough 3 tại đây
+                </div>
+            </div>
+        </div>
+
+        <div class="combo-fruit">
+            <h3>Trái Control</h3>
+
+            <div class="combo-item">
+                <h4>Combo 1</h4>
+                <div class="video-placeholder">
+                    Chèn video combo Control 1 tại đây
+                </div>
+            </div>
+
+            <div class="combo-item">
+                <h4>Combo 2</h4>
+                <div class="video-placeholder">
+                    Chèn video combo Control 2 tại đây
+                </div>
+            </div>
+
+            <div class="combo-item">
+                <h4>Combo 3</h4>
+                <div class="video-placeholder">
+                    Chèn video combo Control 3 tại đây
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+</div>
+
+
+
+
+
+<script>
+function playSound(frequency) {
+
+    let audio = new (window.AudioContext ||
+    window.webkitAudioContext)();
+
+    let oscillator = audio.createOscillator();
+
+    let volume = audio.createGain();
+
+    oscillator.connect(volume);
+    volume.connect(audio.destination);
+
+    oscillator.frequency.value = frequency;
+    oscillator.type = "sine";
+
+    volume.gain.setValueAtTime(0.2, audio.currentTime);
+
+    volume.gain.exponentialRampToValueAtTime(
+        0.001,
+        audio.currentTime + 0.5
+    );
+
+    oscillator.start();
+    oscillator.stop(audio.currentTime + 0.5);
+}
+</script>
+
+</body>
