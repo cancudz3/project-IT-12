@@ -487,39 +487,5 @@ footer {
             </div>
         </div>
 </section>
-
 </div>
-
-
-
-
-
-<script>
-function playSound(frequency) {
-
-    let audio = new (window.AudioContext ||
-    window.webkitAudioContext)();
-
-    let oscillator = audio.createOscillator();
-
-    let volume = audio.createGain();
-
-    oscillator.connect(volume);
-    volume.connect(audio.destination);
-
-    oscillator.frequency.value = frequency;
-    oscillator.type = "sine";
-
-    volume.gain.setValueAtTime(0.2, audio.currentTime);
-
-    volume.gain.exponentialRampToValueAtTime(
-        0.001,
-        audio.currentTime + 0.5
-    );
-
-    oscillator.start();
-    oscillator.stop(audio.currentTime + 0.5);
-}
-</script>
-
 </body>
